@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>tailwindcss</title>
+</head>
+<body>
+    <!-- lg md sm  -->
+    
+    <div class="flex justify-around items-center">
+        <h1 class="text-4xl">Ro<span class="text-indigo-500">oti</span></h1>
+        <ul class="lg:flex hidden gap-10 font-semibold">
+            <li>HOME</li>
+            <li>ABOUT US</li>
+            <li>CONTACT US</li>
+        </ul>
+        <div class="hidden lg:block">
+        <button class="bg-indigo-500 px-4 rounded-md text-white">sing in</button>
+        <button class=" px-4 rounded-md ">sing Up</button>
+        </div>
+        <div class="lg:hidden">
+        <i class="fa-solid text-3xl fa-bars"></i>
+        </div>
+    </div>
+
+    <div class="lg:flex lg:justify-evenly text-center lg:text-start items-center mt-10">
+        <div> 
+            <h1 class="text-3xl font-medium">WOMEN'S NEW IN</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid <br> voluptas maiores facilis omnis vel corporis.</p>
+            <button class="bg-indigo-500 px-20 text-white rounded-sm">SHOW UP</button>
+        </div>
+        <img class="lg:w-[300px] rounded-2xl mt-2 lg:mt-0" src="https://i.pinimg.com/736x/5e/4d/6e/5e4d6e61d92703e15cf15146f9e5760b.jpg" alt="">
+    </div>
+    <div class="flex justify-center gap-4 lg:gap-20 mt-10">
+        <div>
+            <img class="w-24 h-24 rounded-full" src="https://i.pinimg.com/736x/e5/0c/52/e50c52321ca027644b2b7940a3ba67c4.jpg" alt="">
+            <p>Jeans</p>
+        </div>
+        <div>
+            <img class="w-24 h-24 rounded-full" src="https://i.pinimg.com/736x/0a/85/80/0a858023ebae06da11cb923aa3544023.jpg" alt="">
+            <p class="ml-6">Abaayad</p>
+        </div>
+        <div>
+            <img class="w-24 h-24 rounded-full" src="https://i.pinimg.com/736x/30/93/05/3093055cb61580036bbbeec935e7e492.jpg" alt="">
+            <p class="ml-6">Shoes</p>
+        </div>
+         <div>
+            <img class="w-24 h-24 rounded-full" src="https://i.pinimg.com/736x/98/6a/bf/986abf615705ec82c794c50cf578a4c7.jpg" alt="">
+            <p class="ml-6">Shirt</p>
+        </div>
+    </div>
+    <div class="text-center mt-6">
+        <h1 class="border-b-2 border-gray-300" >All Products</h1>
+        <div class="grid lg:grid-cols-4 grid-cols-2 place-self-center gap-10">
+        <div class="shadow-md w-[210px] p-4">
+            <img class="w-[180px] rounded-md" src="https://i.pinimg.com/736x/d3/ce/b3/d3ceb3cff7ff547df7a9ee3c6b95ba53.jpg" alt="">
+            <div class="flex justify-between mt-2">
+                <p>$55</p>
+                <button class="bg-indigo-400 px-2">Add to cart</button>
+            </div>
+        </div>
+        <div class="shadow-md w-[210px] p-4">
+            <img class="w-[180px] rounded-md" src="https://i.pinimg.com/1200x/70/ea/e5/70eae59a8e0ef2066fb6a293a8d761b5.jpg" alt="">
+            <div class="flex justify-between mt-2">
+                <p>$55</p>
+                <button class="bg-indigo-400 px-2">Add to cart</button>
+            </div>
+        </div>
+
+        <div class="shadow-md w-[210px] p-4">
+            <img class="w-[180px] rounded-md" src="https://i.pinimg.com/736x/2b/2b/4f/2b2b4f042fdafe5b72d556647dad9a8f.jpg" alt="">
+            <div class="flex justify-between mt-2">
+                <p>$55</p>
+                <button class="bg-indigo-400 px-2">Add to cart</button>
+            </div>
+        </div>
+
+        <div class="shadow-md w-[210px] p-4">
+            <img class="w-[180px] rounded-md" src="https://i.pinimg.com/736x/63/c5/df/63c5df7a5dc59c148366598cef3aafd1.jpg" alt="">
+            <div class="flex justify-between mt-2">
+                <p>$55</p>
+                <button class="bg-indigo-400 px-2">Add to cart</button>
+            </div>
+        </div>
+        
+        <div class="shadow-md w-[210px] p-4">
+            <img class="w-[180px] rounded-md" src="https://i.pinimg.com/736x/59/56/93/595693f280f0a851951ecdad097b0aea.jpg" alt="">
+            <div class="flex justify-between mt-2">
+                <p>$55</p>
+                <button class="bg-indigo-400 px-2">Add to cart</button>
+            </div>
+        </div>
+
+        <div class="shadow-md w-[210px] p-4">
+            <img class="w-[180px] rounded-md" src="https://i.pinimg.com/1200x/b5/7d/33/b57d33c0689a4372bccc376f43e3f8c2.jpg" alt="">
+            <div class="flex justify-between mt-2">
+                <p>$55</p>
+                <button class="bg-indigo-400 px-2">Add to cart</button>
+            </div>
+        </div>
+
+        <div class="shadow-md w-[210px] p-4">
+            <img class="w-[180px] rounded-md" src="https://i.pinimg.com/236x/23/eb/8a/23eb8af8f740c51cd51ca859d0a78f48.jpg" alt="">
+            <div class="flex justify-between mt-2">
+                <p>$55</p>
+                <button class="bg-indigo-400 px-2">Add to cart</button>
+            </div>
+        </div>
+
+        <div class="shadow-md w-[210px] p-4">
+            <img class="w-[180px] rounded-md" src="https://i.pinimg.com/736x/18/9d/8a/189d8a25757cf271a55950a0937b7707.jpg" alt="">
+            <div class="flex justify-between mt-2">
+                <p>$55</p>
+                <button class="bg-indigo-400 px-2">Add to cart</button>
+            </div>
+        </div>
+
+        </div>
+    </div>
+    <div class="bg-indigo-400 lg:flex justify-evenly items-center p-4 lg:p-0 pt-4 mt-10">
+        <img class="w-[400px] h-[300px] rounded-2xl" src="https://i.pinimg.com/736x/c9/30/08/c9300840513085ca3308a524e96c66d5.jpg" alt="">
+        <div>
+        <P>GETS DISCOUNT</P>
+        <P>SUMMER DISCOUNT 50% OF ALL PRODUCTS</P>
+        <button class="bg-black text-white px-20">Shop Now</button>
+        </div>
+    </div>
+
+    <div class="text-center">
+        <h1 class="text-4xl mt-10">TESTIMONIALS</h1>
+        <div class="lg:flex place-self-center justify-center gap-10 mt-4">
+        <div class="shadow-md bg-gray-300 w-[280px] my-4 lg:my-0 p-4">
+            <div class="flex items-center gap-6">
+            <img class="w-16 h-16 rounded-full" src="https://i.pinimg.com/1200x/34/c4/6a/34c46a63313d339a167b851ffb4290f9.jpg" alt="">
+       <p>JJoan Doe</p>
+       
+        </div>
+        <i class="fa-solid text-yellow-500 fa-star"></i>
+        <i class="fa-solid text-yellow-500 fa-star"></i>
+        <i class="fa-solid text-yellow-500 fa-star"></i>
+        <i class="fa-solid text-yellow-500 fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, mollitia!</p>
+    </div>
+
+    <div class="shadow-md bg-gray-300 w-[280px] my-4 lg:my-0 p-4">
+            <div class="flex items-center gap-6">
+            <img class="w-16 h-16 rounded-full" src="https://i.pinimg.com/1200x/34/c4/6a/34c46a63313d339a167b851ffb4290f9.jpg" alt="">
+       <p>JJoan Doe</p>
+       
+        </div>
+        <i class="fa-solid text-yellow-500 fa-star"></i>
+        <i class="fa-solid text-yellow-500 fa-star"></i>
+        <i class="fa-solid text-yellow-500 fa-star"></i>
+        <i class="fa-solid text-yellow-500 fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, mollitia!</p>
+    </div>
+
+    <div class="shadow-md bg-gray-300 w-[280px] my-4 lg:my-0 p-4">
+            <div class="flex items-center gap-6">
+            <img class="w-16 h-16 rounded-full" src="https://i.pinimg.com/1200x/34/c4/6a/34c46a63313d339a167b851ffb4290f9.jpg" alt="">
+       <p>JJoan Doe</p>
+       
+        </div>
+        <i class="fa-solid text-yellow-500 fa-star"></i>
+        <i class="fa-solid text-yellow-500 fa-star"></i>
+        <i class="fa-solid text-yellow-500 fa-star"></i>
+        <i class="fa-solid text-yellow-500 fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, mollitia!</p>
+    </div>
+    </div>
+    </div>
+
+     <div class="bg-indigo-400 mt-4 p-4">
+        <h1 class="text-4xl">Ro<span class="text-white">oti</span></h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Reiciendis, porro?</p>
+        <div class="flex justify-evenly mt-4">
+            <ul>
+                <h1 class="font-bold text-white">POLICE</h1>
+                <li>Terms</li>
+                <li>Privacy</li>
+            </ul>
+            <ul>
+                <h1 class="font-bold text-white">Contacts us</h1>
+                <li><i class="fa-solid fa-phone"></i>619751584</li>
+                <li><i class="fa-brands fa-facebook"></i>Facebook</li>
+            </ul>
+            <ul>
+                <h1 class="font-bold text-white">Links</h1>
+                <li>Home</li>
+                <li>About Us</li>
+                <li>Contact Us</li>
+            </ul>
+        </div>
+     </div>
+</body>
+</html>
